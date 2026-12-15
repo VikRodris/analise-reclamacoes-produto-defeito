@@ -106,11 +106,12 @@ e propor um plano de melhoria para reduzir esse volume em 50% em 90 dias.
 
 ## 📂 Estrutura do repositório
 
-
-
-
-
-
+├── README.md ← este arquivo
+├── dados/
+│ └── reclamacoes.csv ← planilha simulada de reclamações
+└── imagens/
+├── ishikawa.png ← diagrama de Ishikawa
+└── pareto.png ← gráfico de Pareto
 
 ## 🔗 Autor
 
